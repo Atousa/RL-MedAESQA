@@ -1,0 +1,16 @@
+Original five-fold training output
+
+Mean best-of-eight rubric score
+Fold        Pointwise   Bradley–Terry   Listwise
+1               0.813           0.813      0.689
+2               0.799           0.801      0.799
+3               0.832           0.843      0.772
+4               0.875           0.845      0.854
+5               0.783           0.836      0.748
+Overall         0.820           0.828      0.773
+
+Original Bradley–Terry paired bootstrap
+Paired questions: 40
+Longest-answer mean rubric: 0.814
+Mean gap (Bradley–Terry minus longest): +0.0142
+95% paired bootstrap interval: [-0.0022, +0.0309]
